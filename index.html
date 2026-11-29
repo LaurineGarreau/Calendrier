@@ -335,7 +335,7 @@ async function intro(){
   I.querySelectorAll('.rib').forEach(r=>r.animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration:650,easing:'cubic-bezier(.3,0,.2,1)',fill:'backwards'}));
   bow.animate([{transform:'translate(-50%,-50%) scale(0) rotate(-35deg)',opacity:0},{transform:'translate(-50%,-50%) scale(1.18) rotate(8deg)',opacity:1,offset:.6},{transform:'translate(-50%,-50%) scale(1) rotate(0)',opacity:1}],{duration:750,delay:550,easing:'cubic-bezier(.3,0,.2,1)',fill:'backwards'});
   tag.animate([{transform:'translateX(-50%) translateY(-30px) rotate(-22deg)',opacity:0},{transform:'translateX(-50%) translateY(4px) rotate(2deg)',opacity:1,offset:.65},{transform:'translateX(-50%) rotate(-4deg)',opacity:1}],{duration:700,delay:1150,easing:'ease-out',fill:'backwards'});
-  setTimeout(open,3000);
+  hint.animate([{opacity:0},{opacity:0,offset:.6},{opacity:.85}],{duration:2000,fill:'backwards'});
 }
 
 function garland(){
